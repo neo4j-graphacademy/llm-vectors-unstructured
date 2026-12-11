@@ -4,7 +4,7 @@ load_dotenv()
 
 from langchain_community.document_loaders import DirectoryLoader, TextLoader
 # tag::import_splitter[]
-from langchain.text_splitter import CharacterTextSplitter
+from langchain_text_splitters import CharacterTextSplitter
 # end::import_splitter[]
 # tag::import_vector[]
 from langchain_neo4j import Neo4jVector

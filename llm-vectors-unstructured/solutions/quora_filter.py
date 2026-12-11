@@ -2,9 +2,8 @@ import os
 import json
 import csv
 
-from langchain_community.llms.openai import OpenAI
-from langchain.prompts import PromptTemplate
-from langchain.chains.llm import LLMChain
+from langchain_openai import OpenAI
+from langchain_core.prompts import PromptTemplate
 
 from dotenv import load_dotenv
 load_dotenv()
